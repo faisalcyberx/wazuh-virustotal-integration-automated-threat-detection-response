@@ -75,7 +75,7 @@ Verify the parent rule and log decoder on the actual deployment before relying o
 </active-response>
 ```
 
-**Important topology note:** `local` means the manager host. If the script resides on a separate endpoint, configure an appropriate Wazuh execution location (for example, the specific agent) and install the script on that host. Do not enable the response until this has been verified.
+**Important topology note:** Wazuh `local` executes the response on the monitored endpoint that generated the alert. That is the intended configuration when the Kali agent generates the FIM event and stores `remove-threat.sh`. Use `server` for manager-side execution, or `defined-agent` plus `<agent_id>` for a fixed agent. Verify the target before enabling file deletion.
 
 ## Validation queries
 
