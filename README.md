@@ -120,7 +120,7 @@ Rule IDs 100310–100313 are lab-specific examples. Confirm they are unused befo
 
 Add your genuine lab screenshots to the matching folders. Use the numbered filenames in the [screenshot evidence index](screenshots/README.md) and the detailed [evidence checklist](docs/evidence-checklist.md). Redact API keys, public IPs, usernames, tokens, and unrelated personal information before uploading.
 
-The uploaded captures are organized by lab phase in the [screenshot evidence index](screenshots/README.md). One post-response file-removal verification capture is still outstanding; see the [evidence checklist](docs/evidence-checklist.md).
+The uploaded captures are organized by lab phase in the [screenshot evidence index](screenshots/README.md). The post-response file-removal verification capture is intentionally omitted at the project owner's request; see the [evidence checklist](docs/evidence-checklist.md).
 
 ## Security considerations
 
