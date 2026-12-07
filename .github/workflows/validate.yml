@@ -1,0 +1,37 @@
+name: Repository validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate documentation and response script
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check shell syntax
+        run: bash -n configurations/remove-threat.sh
+
+      - name: Verify response safety guardrails
+        shell: bash
+        run: |
+          grep -Fq 'ALLOWED_DIR="/var/tmp/FIM-Lab"' configurations/remove-threat.sh
+          grep -Fq 'realpath -e' configurations/remove-threat.sh
+          grep -Fq '[ ! -L "$FILENAME" ]' configurations/remove-threat.sh
+
+      - name: Verify required project documentation
+        shell: bash
+        run: |
+          test -s README.md
+          test -s docs/SOP.md
+          test -s docs/architecture.md
+          test -s docs/detection-response.md
+          test -s docs/evidence-checklist.md
