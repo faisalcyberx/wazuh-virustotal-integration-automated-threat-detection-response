@@ -117,7 +117,7 @@ Rule IDs 100310–100313 are lab-specific examples. Confirm they are unused befo
 
 ## Evidence and screenshots
 
-Add your genuine lab screenshots to the matching folders. Use the numbered filenames in the [screenshot evidence index](screenshots/README.md) and the checklist in [docs/SOP.md](docs/SOP.md). Redact API keys, public IPs, usernames, tokens, and unrelated personal information before uploading.
+Add your genuine lab screenshots to the matching folders. Use the numbered filenames in the [screenshot evidence index](screenshots/README.md) and the detailed [evidence checklist](docs/evidence-checklist.md). Redact API keys, public IPs, usernames, tokens, and unrelated personal information before uploading.
 
 Screenshots are intentionally not fabricated or generated. The repository contains placeholders until actual evidence images are added.
 
