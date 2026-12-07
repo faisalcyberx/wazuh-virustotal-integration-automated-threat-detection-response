@@ -19,14 +19,12 @@ Confirm the Active Response location matches the host where remove-threat.sh is 
   <timeout_allowed>no</timeout_allowed>
 </command>
 
-<!-- Manager: illustrative only.
-     This example targets the Kali agent ID 004 used in this lab.
-     Confirm the ID in your own deployment. -->
+<!-- Manager: trigger the response on the endpoint that generated the alert.
+     The Kali endpoint generates the FIM event and hosts remove-threat.sh. -->
 <active-response>
   <disabled>no</disabled>
   <command>remove-threat</command>
-  <location>defined-agent</location>
-  <agent_id>004</agent_id>
+  <location>local</location>
   <rules_id>87105</rules_id>
 </active-response>
 
