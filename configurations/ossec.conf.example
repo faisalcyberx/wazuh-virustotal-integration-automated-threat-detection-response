@@ -20,12 +20,13 @@ Confirm the Active Response location matches the host where remove-threat.sh is 
 </command>
 
 <!-- Manager: illustrative only.
-     "local" runs on the manager itself. Use the correct target location
-     if the script is installed on a separate Wazuh agent. -->
+     This example targets the Kali agent ID 004 used in this lab.
+     Confirm the ID in your own deployment. -->
 <active-response>
   <disabled>no</disabled>
   <command>remove-threat</command>
-  <location>local</location>
+  <location>defined-agent</location>
+  <agent_id>004</agent_id>
   <rules_id>87105</rules_id>
 </active-response>
 
