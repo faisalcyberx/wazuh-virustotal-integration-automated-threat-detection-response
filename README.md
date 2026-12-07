@@ -118,6 +118,57 @@ Rule IDs 100310–100313 are lab-specific examples. Confirm they are unused befo
 
 ## Evidence and screenshots
 
+The following evidence previews are embedded directly from this repository. Select an image to view the full-size capture.
+
+### Environment and configuration
+
+| Wazuh manager status | Wazuh agent status |
+|---|---|
+| ![Wazuh manager status](screenshots/01-environment/01-wazuh-manager-status.PNG) | ![Wazuh agent status](screenshots/01-environment/02-wazuh-agent-status.PNG) |
+
+| VirusTotal API configuration | FIM directory configuration |
+|---|---|
+| ![VirusTotal API configuration](screenshots/02-virustotal-api/03-virustotal-api-key-section.PNG) | ![FIM directory configuration](screenshots/03-fim-configuration/04-fim-directory-configuration.PNG) |
+
+| Custom Wazuh rules | Rules validation |
+|---|---|
+| ![Custom Wazuh rules](screenshots/04-detection-rules/05-wazuh-custom-rules.PNG) | ![Rules validation](screenshots/04-detection-rules/06-wazuh-rules-validation.PNG) |
+
+### VirusTotal integration and threat detection
+
+| Integration configuration | Wazuh manager running |
+|---|---|
+| ![VirusTotal integration configuration](screenshots/05-integration/07-virustotal-integration-configuration.PNG) | ![Wazuh manager running](screenshots/05-integration/08-wazuh-manager-running.PNG) |
+
+| Integration log | EICAR test file |
+|---|---|
+| ![VirusTotal integration log](screenshots/05-integration/09-virustotal-integration-log.PNG) | ![EICAR test file created](screenshots/06-threat-detection/10-eicar-test-file-created.PNG) |
+
+| EICAR SHA-256 | Wazuh FIM detection |
+|---|---|
+| ![EICAR SHA-256](screenshots/06-threat-detection/11-eicar-file-sha256.PNG) | ![Wazuh FIM detection](screenshots/06-threat-detection/12-wazuh-fim-detection.PNG) |
+
+| VirusTotal alert | VirusTotal file analysis |
+|---|---|
+| ![Wazuh VirusTotal alert](screenshots/06-threat-detection/13-wazuh-virustotal-alert.PNG) | ![VirusTotal file analysis](screenshots/06-threat-detection/14-virustotal-file-analysis.PNG) |
+
+### Active Response
+
+| Active Response script | Active Response configuration |
+|---|---|
+| ![Active Response script](screenshots/07-active-response/15-active-response-script.PNG) | ![Active Response configuration](screenshots/07-active-response/16-active-response-configuration.PNG) |
+
+| Active Response validation | Positive VirusTotal detection |
+|---|---|
+| ![Active Response validation](screenshots/07-active-response/17-active-response-validation.PNG) | ![Positive VirusTotal detection](screenshots/07-active-response/18-virustotal-positive-detection.PNG) |
+
+| Active Response execution | Wazuh response success alert |
+|---|---|
+| ![Active Response execution](screenshots/07-active-response/19-active-response-execution.PNG) | ![Wazuh response success alert](screenshots/07-active-response/21-wazuh-response-success-alert.PNG) |
+
+See the complete [screenshot evidence index](screenshots/README.md) for alternate captures and filenames. The post-response file-removal verification capture (Screenshot 20) is intentionally omitted at the project owner's request.
+
+
 Add your genuine lab screenshots to the matching folders. Use the numbered filenames in the [screenshot evidence index](screenshots/README.md) and the detailed [evidence checklist](docs/evidence-checklist.md). Redact API keys, public IPs, usernames, tokens, and unrelated personal information before uploading.
 
 The uploaded captures are organized by lab phase in the [screenshot evidence index](screenshots/README.md). The post-response file-removal verification capture is intentionally omitted at the project owner's request; see the [evidence checklist](docs/evidence-checklist.md).
