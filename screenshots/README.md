@@ -28,13 +28,13 @@ Genuine lab screenshots are grouped by implementation phase. The three files mar
 | Active Response execution | [19-active-response-execution.PNG](07-active-response/19-active-response-execution.PNG) |
 | Wazuh response success alert | [21-wazuh-response-success-alert.PNG](07-active-response/21-wazuh-response-success-alert.PNG) |
 
-## Evidence still required
+## Intentionally not included
 
-- **20-malicious-file-removal-verification.PNG** — capture a post-response check showing that the EICAR test file is absent from `/var/tmp/FIM-Lab/`.
+- **20-malicious-file-removal-verification.PNG** — intentionally omitted at the project owner's request. This optional post-response verification capture is not included in the published evidence set.
 
 ## Security and evidence handling
 
-- Ensure the complete VirusTotal API key is hidden in the API-key screenshot and integration configuration.
+- The project owner confirms that the VirusTotal API key is hidden in screenshots 03 and 07.
 - Redact public IP addresses, personal usernames, account identifiers, tokens, and unrelated desktop content.
 - Do not upload live malware or confidential files.
 - Keep original captures. Alternate captures are retained rather than silently discarded.

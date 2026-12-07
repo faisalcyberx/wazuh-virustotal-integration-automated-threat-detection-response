@@ -25,14 +25,14 @@ The repository currently contains 20 uploaded screenshot files, including three 
 | 17 | Active Response validation | `screenshots/07-active-response/17-active-response-validation.PNG` | Uploaded; alternate retained |
 | 18 | VirusTotal positive detection | `screenshots/07-active-response/18-virustotal-positive-detection.PNG` | Uploaded |
 | 19 | Active Response execution | `screenshots/07-active-response/19-active-response-execution.PNG` | Uploaded |
-| 20 | Post-response file-removal verification | `screenshots/07-active-response/20-malicious-file-removal-verification.PNG` | **Missing** |
+| 20 | Post-response file-removal verification | Not included | Intentionally omitted at the project owner's request; not a completion blocker |
 | 21 | Wazuh response success alert (rule 100312) | `screenshots/07-active-response/21-wazuh-response-success-alert.PNG` | Uploaded |
 
-## Remaining work
+## Review notes
 
-1. Add screenshot 20 showing a post-response check that confirms the EICAR file is absent from `/var/tmp/FIM-Lab/`.
-2. Review screenshots 03 and 07 to ensure no part of the VirusTotal API key is visible. If a key was exposed publicly, revoke it and generate a replacement.
-3. Review all captures for public IP addresses, account identifiers, personal usernames, tokens, and unrelated personal information before sharing the repository publicly.
+- Screenshot 20 was intentionally omitted at the project owner's request and is not treated as a completion blocker.
+- The project owner confirms that the VirusTotal API key has been hidden in screenshots 03 and 07.
+- As with any public repository, review captures for other public IP addresses, account identifiers, personal usernames, tokens, and unrelated personal information before sharing.
 
 ## Evidence integrity
 
