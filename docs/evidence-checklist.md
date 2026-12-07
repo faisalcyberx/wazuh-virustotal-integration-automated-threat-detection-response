@@ -1,42 +1,42 @@
 # Evidence and Screenshot Checklist
 
-Use genuine screenshots captured from the completed lab. The repository intentionally does not contain fabricated evidence.
+## Evidence status
 
-## Screenshot naming and placement
+The repository currently contains 20 uploaded screenshot files, including three alternate captures. Files are organized under `screenshots/` by implementation phase.
 
-| # | Filename | Folder | Evidence objective |
+| # | Evidence | Repository file | Status |
 |---:|---|---|---|
-| 01 | `01-wazuh-manager-status.png` | `01-environment/` | Wazuh manager service is active |
-| 02 | `02-wazuh-agent-status.png` | `01-environment/` | Kali Wazuh agent service is active |
-| 03 | `03-virustotal-api-key-section.png` | `02-virustotal-api/` | VirusTotal API page is available; hide the complete key |
-| 04 | `04-fim-directory-configuration.png` | `03-fim-configuration/` | FIM monitors `/var/tmp/FIM-Lab/` |
-| 05 | `05-wazuh-custom-rules.png` | `04-detection-rules/` | Custom FIM rules 100310 and 100311 |
-| 06 | `06-wazuh-rules-validation.png` | `04-detection-rules/` | Wazuh rules validation succeeds |
-| 07 | `07-virustotal-integration-configuration.png` | `05-integration/` | Integration configured with a redacted API key |
-| 08 | `08-wazuh-manager-running.png` | `05-integration/` | Manager is active after configuration |
-| 09 | `09-virustotal-integration-log.png` | `05-integration/` | Integration activity or lookup result |
-| 10 | `10-eicar-test-file-created.png` | `06-threat-detection/` | EICAR test file exists in the lab folder |
-| 11 | `11-eicar-file-sha256.png` | `06-threat-detection/` | SHA-256 hash of the EICAR test file |
-| 12 | `12-wazuh-fim-detection.png` | `06-threat-detection/` | Wazuh FIM event for the test file |
-| 13 | `13-wazuh-virustotal-alert.png` | `06-threat-detection/` | VirusTotal positive-detection alert (rule 87105) |
-| 14 | `14-virustotal-file-analysis.png` | `06-threat-detection/` | VirusTotal report for the EICAR hash |
-| 15 | `15-active-response-script.png` | `07-active-response/` | Reviewed, path-restricted response script |
-| 16 | `16-active-response-configuration.png` | `07-active-response/` | Active Response command and trigger configuration |
-| 17 | `17-active-response-validation.png` | `07-active-response/` | Configuration/rule validation succeeds |
-| 18 | `18-virustotal-positive-detection.png` | `07-active-response/` | Positive alert that triggers the response |
-| 19 | `19-active-response-execution.png` | `07-active-response/` | Active Response success log |
-| 20 | `20-malicious-file-removal-verification.png` | `07-active-response/` | EICAR file is absent after response |
-| 21 | `21-wazuh-response-success-alert.png` | `07-active-response/` | Manager-side success alert (rule 100312), if configured |
+| 01 | Wazuh manager service status | `screenshots/01-environment/01-wazuh-manager-status.PNG` | Uploaded |
+| 02 | Kali Wazuh agent status | `screenshots/01-environment/02-wazuh-agent-status.PNG` | Uploaded |
+| 03 | VirusTotal API key page | `screenshots/02-virustotal-api/03-virustotal-api-key-section.PNG` | Uploaded — secret visibility must be reviewed |
+| 04 | FIM directory configuration | `screenshots/03-fim-configuration/04-fim-directory-configuration.PNG` | Uploaded |
+| 05 | Custom FIM rules 100310 and 100311 | `screenshots/04-detection-rules/05-wazuh-custom-rules.PNG` | Uploaded |
+| 06 | Wazuh rules validation | `screenshots/04-detection-rules/06-wazuh-rules-validation.PNG` | Uploaded |
+| 07 | VirusTotal integration configuration | `screenshots/05-integration/07-virustotal-integration-configuration.PNG` | Uploaded — secret visibility must be reviewed |
+| 08 | Wazuh manager running | `screenshots/05-integration/08-wazuh-manager-running.PNG` | Uploaded |
+| 09 | VirusTotal integration log | `screenshots/05-integration/09-virustotal-integration-log.PNG` | Uploaded |
+| 10 | EICAR test file created | `screenshots/06-threat-detection/10-eicar-test-file-created.PNG` | Uploaded |
+| 11 | EICAR SHA-256 | `screenshots/06-threat-detection/11-eicar-file-sha256.PNG` | Uploaded |
+| 12 | Wazuh FIM detection | `screenshots/06-threat-detection/12-wazuh-fim-detection.PNG` | Uploaded; alternate retained |
+| 13 | VirusTotal positive alert | `screenshots/06-threat-detection/13-wazuh-virustotal-alert.PNG` | Uploaded; alternate retained |
+| 14 | VirusTotal file analysis | `screenshots/06-threat-detection/14-virustotal-file-analysis.PNG` | Uploaded |
+| 15 | Restricted Active Response script | `screenshots/07-active-response/15-active-response-script.PNG` | Uploaded |
+| 16 | Active Response configuration | `screenshots/07-active-response/16-active-response-configuration.PNG` | Uploaded |
+| 17 | Active Response validation | `screenshots/07-active-response/17-active-response-validation.PNG` | Uploaded; alternate retained |
+| 18 | VirusTotal positive detection | `screenshots/07-active-response/18-virustotal-positive-detection.PNG` | Uploaded |
+| 19 | Active Response execution | `screenshots/07-active-response/19-active-response-execution.PNG` | Uploaded |
+| 20 | Post-response file-removal verification | `screenshots/07-active-response/20-malicious-file-removal-verification.PNG` | **Missing** |
+| 21 | Wazuh response success alert (rule 100312) | `screenshots/07-active-response/21-wazuh-response-success-alert.PNG` | Uploaded |
 
-## Before uploading
+## Remaining work
 
-- Capture the real lab state; do not edit evidence to imply a result that did not occur.
-- Hide the complete VirusTotal API key. A partially visible key is still a secret.
-- Redact public IP addresses, private hostnames, account identifiers, access tokens, and unrelated personal information.
-- Keep terminal output readable and include command or dashboard context where practical.
-- Do not upload live malware, confidential files, or unrelated screenshots.
-- If a step was not completed or an alert was not generated, leave that item pending instead of substituting another image.
+1. Add screenshot 20 showing a post-response check that confirms the EICAR file is absent from `/var/tmp/FIM-Lab/`.
+2. Review screenshots 03 and 07 to ensure no part of the VirusTotal API key is visible. If a key was exposed publicly, revoke it and generate a replacement.
+3. Review all captures for public IP addresses, account identifiers, personal usernames, tokens, and unrelated personal information before sharing the repository publicly.
 
-## Completion status
+## Evidence integrity
 
-This checklist describes expected evidence only. A filename or placeholder does not prove that a test passed. Mark a stage complete only after reviewing the genuine screenshot and, where appropriate, the underlying command output or Wazuh event.
+- Keep genuine, unaltered lab captures. Alternate captures are preserved rather than discarded.
+- Do not upload live malware, confidential files, or real API credentials.
+- A screenshot filename does not prove a configuration is correct or that a test succeeded.
+- Do not mark missing evidence as complete or claim that automated removal was verified without the corresponding post-response check.
