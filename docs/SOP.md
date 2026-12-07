@@ -313,8 +313,7 @@ Add these blocks inside the existing manager `<ossec_config>` element:
 <active-response>
   <disabled>no</disabled>
   <command>remove-threat</command>
-  <location>defined-agent</location>
-  <agent_id>004</agent_id>
+  <location>local</location>
   <rules_id>87105</rules_id>
 </active-response>
 ```
