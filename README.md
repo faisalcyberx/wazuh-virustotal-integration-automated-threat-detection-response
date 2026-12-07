@@ -97,7 +97,7 @@ Use your own manager address, agent name, and environment-specific values. Do no
 8. Configure the restricted Active Response script and response rules.
 9. Validate detection, response execution, file removal, and the resulting alert.
 
-The full step-by-step procedure is in **[docs/SOP.md](docs/SOP.md)**. Review the [architecture](docs/architecture.md) and [detection and response notes](docs/detection-response.md) before adapting the lab.
+The full step-by-step procedure is in **[docs/SOP.md](docs/SOP.md)**. Review the [architecture](docs/architecture.md), [detection and response notes](docs/detection-response.md), and [screenshot evidence checklist](docs/evidence-checklist.md) before adapting the lab.
 
 ## Custom rule reference
 
