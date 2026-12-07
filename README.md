@@ -137,7 +137,7 @@ Read the repository [Security Policy](SECURITY.md) before running or adapting th
 
 - [Wazuh documentation](https://documentation.wazuh.com/current/)
 - [Wazuh – VirusTotal integration](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/virus-total-integration.html)
-- [Wazuh – Detecting and removing malware using VirusTotal](https://documentation.wazuh.com/current/user-manual/capabilities/malware-detection/virus-total-integration.html)
+- [Wazuh – Detecting and removing malware using VirusTotal](https://documentation.wazuh.com/current/proof-of-concept-guide/detect-remove-malware-virustotal.html)
 - [VirusTotal](https://www.virustotal.com/)
 - [VirusTotal API documentation](https://docs.virustotal.com/reference/overview)
 - [EICAR anti-malware test file](https://www.eicar.org/download-anti-malware-testfile/)
