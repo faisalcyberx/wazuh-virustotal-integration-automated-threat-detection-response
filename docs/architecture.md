@@ -24,7 +24,7 @@
 - Do not send confidential files to public scanning services without authorization. This lab uses the public EICAR test artifact.
 - A no-result VirusTotal response is unknown, not a clean verdict.
 - The response script is destructive. Test in an isolated lab, validate the target path, and verify the command runs on the intended endpoint.
-- Manager and endpoint are distinct systems in many deployments. The Active Response `location` setting must match where the script is installed. A `local` response runs locally on the manager, not magically on a remote agent.
+- The Active Response location must match the intended execution host. `local` runs on the monitored endpoint that generated the alert; `server` runs on the manager; `defined-agent` targets a fixed agent using `agent_id`. In this lab, the Kali endpoint generates the FIM event and hosts the script, so `local` is the intended location.
 
 ## Architecture summary
 
