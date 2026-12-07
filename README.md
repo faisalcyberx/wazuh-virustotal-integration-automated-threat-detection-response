@@ -5,7 +5,7 @@
 **Project type:** Blue Team | SIEM | Threat Intelligence | Malware Detection  
 **Platform:** Wazuh SIEM 4.14.x, Ubuntu Server 24.04, Kali Linux Wazuh Agent, VirusTotal Community API
 
-[![Platform](https://img.shields.io/badge/SIEM-Wazuh-blue)](https://wazuh.com/) [![Threat Intelligence](https://img.shields.io/badge/Threat%20Intelligence-VirusTotal-394EFF)](https://www.virustotal.com/) [![Lab](https://img.shields.io/badge/Lab-EICAR%20Test%20Sample-orange)](https://www.eicar.org/)
+[![Platform](https://img.shields.io/badge/SIEM-Wazuh-blue)](https://wazuh.com/) [![Threat Intelligence](https://img.shields.io/badge/Threat%20Intelligence-VirusTotal-394EFF)](https://www.virustotal.com/) [![Lab](https://img.shields.io/badge/Lab-EICAR%20Test%20Sample-orange)](https://www.eicar.org/) [![Validation](https://github.com/faisalcyberx/wazuh-virustotal-integration-automated-threat-detection-response/actions/workflows/validate.yml/badge.svg)](https://github.com/faisalcyberx/wazuh-virustotal-integration-automated-threat-detection-response/actions/workflows/validate.yml)
 
 ## Overview
 
@@ -66,7 +66,11 @@ Use your own manager address, agent name, and environment-specific values. Do no
 .
 ├── README.md
 ├── LICENSE
+├── SECURITY.md
 ├── .gitignore
+├── .github/
+│   └── workflows/
+│       └── validate.yml
 ├── docs/
 │   ├── SOP.md
 │   ├── architecture.md
@@ -118,6 +122,8 @@ Add your genuine lab screenshots to the matching folders. Use the numbered filen
 Screenshots are intentionally not fabricated or generated. The repository contains placeholders until actual evidence images are added.
 
 ## Security considerations
+
+Read the repository [Security Policy](SECURITY.md) before running or adapting the Active Response example.
 
 - Never commit a real VirusTotal API key. Use the placeholder `YOUR_VIRUSTOTAL_API_KEY` in examples.
 - Do not expose API keys in terminal screenshots, dashboard captures, logs, or articles.
